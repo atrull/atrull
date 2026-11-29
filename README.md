@@ -4,7 +4,7 @@
 
 **Platform Engineering / Tech Leadership** · Multi-Cloud · SDLC · Observability · MLOps · AI-Augmented Delivery
 
-I fix the way engineering teams ship: I take sprawling, hand-run estates and turn them into automated platforms with guardrails and monitoring, then level up the team that inherits them. POC-to-Production is my daily path.
+I fix the way engineering teams ship: I take sprawling, hand-run estates and turn them into automated platforms with guardrails and monitoring, then level up the team that inherits them. POC-to-Production is my daily path. 25 years in infrastructure, from 2000 to now.
 
 > "Show me a constraint everyone's quietly living with - I'll show you the way through it."
 
@@ -13,6 +13,8 @@ I fix the way engineering teams ship: I take sprawling, hand-run estates and tur
 - **Role:** Tech Lead / Platform Engineer (contract) at Choreograph (WPP), leading 6–12 engineers on high-value AdTech platforms.
 - **Building:** an MMM (and other AdTech) platform for some of the world's biggest brands, and [PairDojo](https://pairdojo.com), collaborative working-session interviews. Off the clock, [Quismon](https://quismon.com), a monitoring platform built to my own design.
 - **Where:** Based in Spain (CET), remote with onsite for milestones. Open to permanent or contract: I bias toward interesting problems, real responsibility and leading.
+
+**Stack:** Kubernetes · Terraform/Terragrunt · Flux2/ArgoCD · Datadog/Prometheus · Vault · Go · Python · AWS/GCP/Azure
 
 ## Impact
 
@@ -24,6 +26,7 @@ I fix the way engineering teams ship: I take sprawling, hand-run estates and tur
 | Clear Channel | DevOps for cloud platforms plus 10K+ street-advertising nodes | Cross-cloud Vault, 12-factor, and the CINC and WireGuard Terraform modules released as open source |
 | Lloyds Bank (Automation Logic) | Chef/Packer/Terraform standards on a critical public cloud project | Multi-environment, multi-cloud infrastructure built fully dynamically |
 | McKinsey | IaC practice worldwide; clinical trial automation in AWS China | Keys kept far from data in a low-trust environment |
+| Youse / McKinsey | Launch of the first phone-app direct insurer in Brazil | Bridged traditional systems and cloud to open a new primary sales channel: 15% year-on-year growth over a decade |
 | Cable & Wireless | Recovered an ISP from a total outage | DNS re-architected to be distributed |
 
 ## Selected projects
@@ -47,3 +50,4 @@ These projects are private monorepos, shown by their homepages. Most of my work 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-atrull-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/atrull)
 [![GitLab](https://img.shields.io/badge/GitLab-atrull-FC6D26?logo=gitlab&logoColor=white)](https://gitlab.com/atrull)
 [![Keybase](https://img.shields.io/badge/Keybase-atrull-33A0FF?logo=keybase&logoColor=white)](https://keybase.io/atrull)
+[![Email](https://img.shields.io/badge/Email-alex%2Bprofile%40trull.org-EA4335?logo=gmail&logoColor=white)](mailto:alex+profile@trull.org)
