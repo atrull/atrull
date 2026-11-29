@@ -1,8 +1,15 @@
-<img src="alex hand.jpg" alt="Alex Trull" width="160" align="left" style="border-radius:50%; margin:0 16px 8px 0;">
+<table>
+<tr>
+<td><img src="alex hand.jpg" alt="Alex Trull" width="160"></td>
+<td>
 
-# Alex Trull
+<h1>Alex Trull</h1>
 
 **Platform Engineering / Tech Leadership** · Multi-Cloud · SDLC · Observability · MLOps · AI-Augmented Delivery
+
+</td>
+</tr>
+</table>
 
 I fix the way engineering teams ship: I take sprawling, hand-run estates and turn them into automated platforms with guardrails and monitoring, then level up the team that inherits them. POC-to-Production is my daily path. 25 years in infrastructure, from 2000 to now.
 
