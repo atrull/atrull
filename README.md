@@ -11,7 +11,7 @@ I fix the way engineering teams ship: I take sprawling, hand-run estates and tur
 ### Now
 
 - **Role:** Tech Lead / Platform Engineer (contract) at Choreograph (WPP), leading 6–12 engineers on high-value AdTech platforms.
-- **Building:** Flux2/ArgoCD GitOps and Kubernetes across five regional clusters (Terraform/Terragrunt, AWS and GCP), observability as code, and MLOps that turns algorithms into APIs. Off the clock, [Quismon](https://quismon.com), a monitoring platform built to my own design.
+- **Building:** an MMM (and other AdTech) platform for some of the world's biggest brands, and [PairDojo](https://pairdojo.com), collaborative working-session interviews. Off the clock, [Quismon](https://quismon.com), a monitoring platform built to my own design.
 - **Where:** Based in Spain (CET), remote with onsite for milestones. Open to permanent or contract: I bias toward interesting problems, real responsibility and leading.
 
 ## Impact
@@ -36,18 +36,9 @@ I fix the way engineering teams ship: I take sprawling, hand-run estates and tur
 | [terraform-overbuilt-getmyip](https://github.com/atrull/terraform-overbuilt-getmyip) | Find your IP when you have several and the normal modules fail | Maintained |
 | [Link G4X Power Predictor](https://github.com/atrull/powerpredictor) | Predict engine power from ECU-logged pulls | Hobby |
 | [declarativeaccess.net](https://declarativeaccess.net) | "IaC for IAM": onboarding and offboarding should be document-driven | Writing |
+| [CINC server (a Chef fork)](https://gitlab.com/cinc-project/tf-aws-native-cinc) | Terraform module to run your own CINC server in AWS: closure for my love of the Opscode Chef project | Contributed |
 
 These projects are private monorepos, shown by their homepages. Most of my work lives in private and corporate repositories (GitHub and [GitLab](https://gitlab.com/atrull)). There is more detail in the highlights on my [site](https://rsafirstgen.com).
-
-## Earlier work: done, not maintained
-
-These are from my Chef and configuration-management years (2014–2020). I leave them up as a record; please don't expect fixes or answers to issues.
-
-- [cinc-client_cookbook](https://github.com/atrull/cinc-client_cookbook), [encrypted_blockdevice_cookbook](https://github.com/atrull/encrypted_blockdevice_cookbook), [ephemeral_raid_cookbook](https://github.com/atrull/ephemeral_raid_cookbook)
-- [terraform-aws-wireguard](https://github.com/atrull/terraform-aws-wireguard), [terraform-aws-s3-crossacount-datasync](https://github.com/atrull/terraform-aws-s3-crossacount-datasync)
-- [weaponized-trufflehog](https://github.com/atrull/weaponized-trufflehog), [fake-public-secrets](https://github.com/atrull/fake-public-secrets), [recruiters-filter](https://github.com/atrull/recruiters-filter)
-
-The many forked Terraform modules are upstream forks kept for reference.
 
 ## Where to find me
 
