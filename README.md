@@ -1,15 +1,8 @@
-<table>
-<tr>
-<td><img src="alex hand.jpg" alt="Alex Trull" width="160"></td>
-<td>
+# Alex Trull
 
-<h1>Alex Trull</h1>
+<img src="alex hand.jpg" alt="Alex Trull" width="160" align="left">
 
 **Platform Engineering / Tech Leadership** · Multi-Cloud · SDLC · Observability · MLOps · AI-Augmented Delivery
-
-</td>
-</tr>
-</table>
 
 I fix the way engineering teams ship: I take sprawling, hand-run estates and turn them into automated platforms with guardrails and monitoring, then level up the team that inherits them. POC-to-Production is my daily path. 25 years in infrastructure, from 2000 to now.
 
@@ -18,7 +11,7 @@ I fix the way engineering teams ship: I take sprawling, hand-run estates and tur
 ### Now
 
 - **Role:** Tech Lead / Platform Engineer (contract) at Choreograph (WPP), leading 6–12 engineers on high-value AdTech platforms.
-- **Building:** an MMM (and other AdTech) platform for some of the world's biggest brands, and [PairDojo](https://pairdojo.com), collaborative working-session interviews. Off the clock, [Quismon](https://quismon.com), a monitoring platform built to my own design.
+- **Building:** an MMM (and other AdTech) platform for some of the world's biggest brands. On the side, [Quismon](https://quismon.com), a monitoring platform built to my own design, and [PairDojo](https://pairdojo.com), collaborative working-session interviews.
 - **Where:** Based in Spain (CET), remote with onsite for milestones. Open to permanent or contract: I bias toward interesting problems, real responsibility and leading.
 
 **Stack:** Kubernetes · Terraform/Terragrunt · Flux2/ArgoCD · Datadog/Prometheus · Vault · Go · Python · AWS/GCP/Azure
