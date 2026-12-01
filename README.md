@@ -10,7 +10,7 @@ I fix the way engineering teams ship: I take sprawling, hand-run estates and tur
 
 ### Now
 
-- **Role:** Tech Lead / Platform Engineer (contract) at Choreograph (WPP), leading 6–12 engineers on high-value AdTech platforms.
+- **Role:** Tech Lead / Platform Engineer (contract) at WPP, leading 6–12 engineers on high-value AdTech platforms.
 - **Building:** an MMM (and other AdTech) platform for some of the world's biggest brands. On the side, [Quismon](https://quismon.com), a monitoring platform built to my own design, and [PairDojo](https://pairdojo.com), collaborative working-session interviews.
 - **Where:** Based in Spain (CET), remote with onsite for milestones. Open to permanent or contract: I bias toward interesting problems, real responsibility and leading.
 
@@ -20,8 +20,8 @@ I fix the way engineering teams ship: I take sprawling, hand-run estates and tur
 
 | Project | What | Impact |
 |---|---|---|
-| Choreograph (WPP) | GitOps, autoscaling and SLO-based observability for AdTech platforms in 5 global regions | Replaced reactive firefighting with proactive monitoring; kept Dell's ads serving through Black Friday and Cyber Monday |
-| Choreograph (WPP) | MMM product for IKEA, POC to production; algorithms shipped as FastAPI services on PyPI | "You lit a fire under the team" (VP of Engineering) |
+| WPP | GitOps, autoscaling and SLO-based observability for AdTech platforms in 5 global regions | Replaced reactive firefighting with proactive monitoring; kept Dell's ads serving through Black Friday and Cyber Monday |
+| WPP | MMM product for IKEA, POC to production; algorithms shipped as FastAPI services on PyPI | "You lit a fire under the team" (VP of Engineering) |
 | Dye & Durham | First DevOps pipeline in the business; 100+ cloud accounts, 30 products, AWS/Azure/GCP, Vault, Terraform + GitOps | FinOps environment scheduling contributed to millions in savings |
 | Clear Channel | DevOps for cloud platforms plus 10K+ street-advertising nodes | Cross-cloud Vault, 12-factor, and the CINC and WireGuard Terraform modules released as open source |
 | Lloyds Bank (Automation Logic) | Chef/Packer/Terraform standards on a critical public cloud project | Multi-environment, multi-cloud infrastructure built fully dynamically |
